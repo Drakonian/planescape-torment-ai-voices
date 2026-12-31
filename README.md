@@ -120,7 +120,8 @@ The remaining ~490 characters use carefully designed voices, but with fewer refi
 1. Download the latest release from the [Releases](../../releases) page
 2. Extract the archive into your PST:EE game directory
 3. Run `setup-PST_AI_Voices.exe`
-4. Select which voice packs to install:
+4. If it asks for a language, pick the one you play in. Your game text stays in that language; only the voices are English.
+5. Select which voice packs to install:
 
 | Component | Characters | Lines |
 |-----------|-----------|-------|
@@ -128,8 +129,20 @@ The remaining ~490 characters use carefully designed voices, but with fewer refi
 | **Key Story NPCs** | Ravel, Trias, Pharod, Mebbeth, Lothar, Fhjull Forked-Tongue | ~750 |
 | **Side NPCs** | Fell, Ebb, Hamrys, Yves, Soego, Incar, Pillar, Dolora, and more | ~1,300 |
 | **Minor NPCs** | Hundreds of smaller characters throughout the game | ~10,000 |
+| **Replace Original Actor Recordings** | Lines the original cast recorded for Annah, Ignus, Trias, Nordom, Fhjull, Deionarra and Vhailor. Skip it to keep the original actors. | 112 |
 
 You can install any combination &mdash; companions only, everything, or anything in between.
+
+### Steam Deck and Linux (Steam version)
+The installer is a Windows program, so run it through Proton:
+1. Extract the archive into the game folder, usually `~/.steam/steam/steamapps/common/Planescape Torment Enhanced Edition`
+2. In Steam, choose **Add a Game** > **Add a Non-Steam Game** and pick `setup-PST_AI_Voices.exe` from that folder
+3. Open its **Properties** > **Compatibility** and force **Proton Experimental**
+4. Run it like a game and choose the voice packs. Minor NPCs take the longest.
+5. Remove the installer from your Steam library when it is done
+
+### Updating from 1.0 or 1.1
+Extract the new version over the old one and run the installer again, choosing to re-install each voice pack. If an older version turned your game text English, this brings your language back.
 
 ### Uninstall
 Run `setup-PST_AI_Voices.exe` again and choose Uninstall. WeiDU restores all original files automatically.
@@ -137,7 +150,7 @@ Run `setup-PST_AI_Voices.exe` again and choose Uninstall. WeiDU restores all ori
 ## Known Limitations
 
 - **AI-generated audio may contain artifacts** &mdash; occasional mispronunciations, odd emphasis, or slight audio glitches. This is the nature of current TTS technology.
-- **Planescape-specific terminology** &mdash; Words like "baatezu," "githzerai," "Sigil" (pronounced "SIJ-il"), and planar slang sometimes trip up the TTS engine.
+- **Planescape-specific terminology** &mdash; Words like "baatezu," "githzerai," "Sigil" (pronounced "SIG-il", with a hard G), and planar slang sometimes trip up the TTS engine.
 - **Dialogue continues after conversation ends** &mdash; If the last line in a conversation is long, the voice may keep playing after you close the dialogue window. This is an Infinity Engine limitation, not a mod bug.
 - **~5% of dialogue unvoiced** &mdash; Some edge cases (dynamic text, heavily scripted sequences) are not covered.
 
@@ -145,6 +158,12 @@ Run `setup-PST_AI_Voices.exe` again and choose Uninstall. WeiDU restores all ori
 
 **Q: Does this work with other mods?**
 A: Yes. Since it uses WeiDU, it's compatible with other PST:EE mods. Install order shouldn't matter for most mods.
+
+**Q: Does this work if I play in another language?**
+A: Yes, from version 1.2. The voices are English, but your game text is left as it is, including fan translations.
+
+**Q: Setup says the PST_AI_Voices folder is missing or incomplete.**
+A: The archive was not fully extracted, or it went to the wrong place. `setup-PST_AI_Voices.exe` and the `PST_AI_Voices` folder must both sit next to `Torment.exe`.
 
 **Q: Can I use just the companion voices?**
 A: Absolutely. Each component is independent &mdash; install only what you want.

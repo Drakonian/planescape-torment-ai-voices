@@ -24,8 +24,8 @@ This is a **free fan project** made for the love of the game. No monetization, n
 | | |
 |---|---|
 | **Characters voiced** | ~530 unique voices |
-| **Total voice lines** | 14,000+ |
-| **Dialogue coverage** | ~95% of all in-game text |
+| **Total voice lines** | 15,200+ |
+| **Dialogue coverage** | 99% of character dialogue and narration |
 | **Voice profiles** | Each character has a distinct, hand-crafted voice |
 | **Top 40 characters** | Extra voice refinement with multiple iterations |
 | **Price** | Free, forever |
@@ -114,7 +114,7 @@ The remaining ~490 characters use carefully designed voices, but with fewer refi
 
 ### Requirements
 - Planescape: Torment Enhanced Edition (Steam, GOG, or Beamdog)
-- ~1 GB disk space (OGG compressed) or ~5 GB (uncompressed WAV)
+- ~1.3 GB disk space for the download, and the same again once installed
 
 ### Steps
 1. Download the latest release from the [Releases](../../releases) page
@@ -128,7 +128,7 @@ The remaining ~490 characters use carefully designed voices, but with fewer refi
 | **Companion Voices** | Morte, Annah, Fall-From-Grace, Dakkon, Nordom, Vhailor, Ignus | ~2,400 |
 | **Key Story NPCs** | Ravel, Trias, Pharod, Mebbeth, Lothar, Fhjull Forked-Tongue | ~750 |
 | **Side NPCs** | Fell, Ebb, Hamrys, Yves, Soego, Incar, Pillar, Dolora, and more | ~1,300 |
-| **Minor NPCs** | Hundreds of smaller characters throughout the game | ~10,000 |
+| **Minor NPCs** | Hundreds of smaller characters throughout the game | ~10,900 |
 | **Replace Original Actor Recordings** | Lines the original cast recorded for Annah, Ignus, Trias, Nordom, Fhjull, Deionarra and Vhailor. Skip it to keep the original actors. | 112 |
 
 You can install any combination &mdash; companions only, everything, or anything in between.
@@ -152,7 +152,7 @@ Run `setup-PST_AI_Voices.exe` again and choose Uninstall. WeiDU restores all ori
 - **AI-generated audio may contain artifacts** &mdash; occasional mispronunciations, odd emphasis, or slight audio glitches. This is the nature of current TTS technology.
 - **Planescape-specific terminology** &mdash; Words like "baatezu," "githzerai," "Sigil" (pronounced "SIG-il", with a hard G), and planar slang sometimes trip up the TTS engine.
 - **Dialogue continues after conversation ends** &mdash; If the last line in a conversation is long, the voice may keep playing after you close the dialogue window. This is an Infinity Engine limitation, not a mod bug.
-- **~5% of dialogue unvoiced** &mdash; Some edge cases (dynamic text, heavily scripted sequences) are not covered.
+- **A few lines are silent** &mdash; About 70 leftover entries, mostly developer notes and placeholders, have no voice.
 
 ## FAQ
 
@@ -172,7 +172,7 @@ A: Absolutely. Each component is independent &mdash; install only what you want.
 A: Taste is subjective! These are AI interpretations, not definitive versions. If a specific character sounds broken (glitches, wrong gender, etc.), please open an issue.
 
 **Q: Why is the download so large?**
-A: 14,000+ voice lines is a lot of audio. The OGG-compressed release is ~1 GB. The uncompressed version is ~5 GB.
+A: 15,200+ voice lines is about 58 hours of audio. It is already compressed: ~1.3 GB instead of ~9 GB.
 
 **Q: Is this legal?**
 A: This mod generates new, original voice performances using TTS. It does not clone, sample, or reproduce any existing voice actor's performance. It's distributed as a free fan mod.

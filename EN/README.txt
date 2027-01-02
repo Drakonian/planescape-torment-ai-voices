@@ -2,9 +2,9 @@
 PST AI Voices — AI-Generated Voice Mod for Planescape: Torment EE
 ============================================================
 
-Version: v1.2
+Version: v1.3
 Total characters: 534
-Total voice lines: 15323
+Total voice lines: 15415
 
 DISCLAIMER
 ----------------------------------------
@@ -17,7 +17,7 @@ INSTALLATION
 3. If asked for a language, pick the one you play in. Your game text is not changed.
 4. Select which voice components to install:
 
-   Component 0: Companion Voices (2324 lines)
+   Component 0: Companion Voices (2323 lines)
      Annah, Dakkon, Fall-From-Grace, Ignus, Morte, Nordom, Vhailor
 
    Component 1: Key Story NPC Voices (720 lines)
@@ -31,6 +31,10 @@ INSTALLATION
 
    Component 4: Replace Original Actor Recordings (skip to keep the original actors) (112 lines)
      Annah, Deion, Fhjull Forked-Tongue, Ignus, Nordom, Trias, Vhailor
+
+   Component 5: Bestiary and Biography Voices (needs the Planescape Torment Forever mod) (93 lines)
+     Annah's biography, Bestiary, Dak'kon's biography, Fall-From-Grace's biography, Ignus's biography, Morte's biography, Nordom's biography, Vhailor's biography
+     Free mod that plays them: https://github.com/b5635/pst-ee-forever
 
 UNINSTALLATION
 ----------------------------------------

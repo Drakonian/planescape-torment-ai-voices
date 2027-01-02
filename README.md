@@ -11,6 +11,7 @@
   <a href="#installation">Installation</a> ·
   <a href="#voice-samples">Voice samples</a> ·
   <a href="#faq">FAQ</a> ·
+  <a href="#recommended-planescape-torment-forever">Recommended mod</a> ·
   <a href="#voices-for-other-games-sayeth">Voices for other games</a>
 </p>
 
@@ -21,11 +22,14 @@ Planescape: Torment is one of the best-written RPGs ever made, but only about 2%
   <a href="https://www.youtube.com/watch?v=21MIzEyCRXQ">Watch the demo on YouTube</a>
 </p>
 
+> [!TIP]
+> **I recommend playing with [Planescape Torment Forever](https://github.com/b5635/pst-ee-forever)**, a great free mod by b5635. It adds turn-based combat, a party of up to eight, HD art and dynamic lighting. Together, the two mods also read aloud the bestiary, your companions' biographies and what you examine in the world. [How it works](#recommended-planescape-torment-forever)
+
 - **530 voices**, from Morte and Annah to the zombies in the Mortuary
 - **15,200+ new lines**, so 99% of character dialogue and narration is now voiced
 - **Works with every game language.** The voices are English, and your game text stays as it is
 - **You choose what to install**, and you can keep the original actors' recordings
-- **New in 1.3:** voices for the bestiary and your companions' biographies, played by the free [Planescape Torment Forever](#bestiary-and-biographies-planescape-torment-forever) mod
+- **New in 1.3:** 416 voiced texts beyond the dialogue, for everyone who also plays with [Planescape Torment Forever](#recommended-planescape-torment-forever)
 - **Free, forever**
 
 ## Voice samples
@@ -63,7 +67,7 @@ You need **Planescape: Torment Enhanced Edition** (Steam, GOG or Beamdog) and ab
 | **Side characters** | Fell, Ebb, Hamrys, Yves, Soego, Dolora and more | ~1,300 |
 | **Minor characters** | Hundreds of people, creatures and objects across the Planes | ~10,800 |
 | **Replace original recordings** | Lines the original cast recorded for Annah, Ignus, Trias, Nordom, Fhjull, Deionarra and Vhailor. **Skip this pack to keep the original actors.** | 112 |
-| **Bestiary and biographies** | The narrator reads the bestiary, and your seven companions tell their own stories. **Needs [Planescape Torment Forever](#bestiary-and-biographies-planescape-torment-forever).** | 93 |
+| **Bestiary, biographies and examine texts** | The narrator reads the bestiary and describes what you examine, and your seven companions tell their own stories. **Needs [Planescape Torment Forever](#recommended-planescape-torment-forever).** | 416 |
 
 **To update from 1.2,** copy the new version over the old one, run setup again and install the new pack. You can leave the others as they are.
 
@@ -84,18 +88,19 @@ The installer is a Windows program, so run it through Proton:
 
 </details>
 
-## Bestiary and biographies: Planescape Torment Forever
+## Recommended: Planescape Torment Forever
 
-The game never reads the bestiary and the biographies aloud, and this mod alone can't change that. **[Planescape Torment Forever](https://github.com/b5635/pst-ee-forever)** by b5635 can. It is a free mod that also adds turn-based combat, a party of up to eight, HD art and multiplayer.
+**[Planescape Torment Forever](https://github.com/b5635/pst-ee-forever)** by b5635 is a great mod, and I recommend playing it together with this one. It is free and brings the game up to date: turn-based combat, a party of up to eight, HD art, dynamic lighting and more. You choose which parts to use.
 
-With both mods installed:
+It can also read aloud texts that the game itself never speaks, and PST AI Voices has the voices for them:
 
 - **Bestiary:** pick a creature or a companion, and the narrator reads the entry. New entries are read a few seconds after you get them.
 - **Biographies:** open a companion's biography, and they tell it in their own voice.
+- **Examine texts:** click something with the **?** cursor, and the narrator describes it.
 
-It needs the 64-bit game, version 3.2.2.0. You can install the two mods in any order. Without it, these 93 lines stay silent and everything else works as usual.
+To get them, install both mods in any order and choose the **Bestiary, Biography and Examine Voices** pack in setup. Planescape Torment Forever needs the 64-bit game, version 3.2.2.0. Without it, these 416 lines stay silent and everything else works as usual.
 
-**[Get Planescape Torment Forever](https://github.com/b5635/pst-ee-forever/releases/latest)** · [Nexus Mods](https://www.nexusmods.com/planescapetormentenhancededition/mods/27)
+**[Get Planescape Torment Forever](https://github.com/b5635/pst-ee-forever/releases/latest)** · [Nexus Mods](https://www.nexusmods.com/planescapetormentenhancededition/mods/27) · [See what it can do](https://b5635.github.io/pst-ee-forever/)
 
 ## Good to know
 
@@ -152,7 +157,7 @@ Torment often mixes speech and description in one line, such as *He pauses.* "Th
 
 - **Voices:** [ElevenLabs](https://elevenlabs.io) text-to-speech
 - **Installer:** [WeiDU](https://weidu.org)
-- **Bestiary and biography playback:** [Planescape Torment Forever](https://github.com/b5635/pst-ee-forever) by b5635
+- **Playback of the bestiary, biographies and examine texts:** [Planescape Torment Forever](https://github.com/b5635/pst-ee-forever) by b5635
 - **Original game:** Black Isle Studios, Interplay Entertainment and Beamdog
 
 ---

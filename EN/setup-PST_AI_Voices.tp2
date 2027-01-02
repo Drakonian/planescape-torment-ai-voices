@@ -58,10 +58,12 @@ REQUIRE_FILE ~PST_AI_Voices/audio/original_actors/VH68420V.WAV~ ~The PST_AI_Voic
 COPY ~PST_AI_Voices/audio/original_actors~ ~override~
 LAF attach_voices STR_VAR component = ~original_actors~ END
 
-// Annah's biography, Bestiary, Dak'kon's biography, Fall-From-Grace's biography, Ignus's biography, Morte's biography, Nordom's biography, Vhailor's biography
-BEGIN ~Bestiary and Biography Voices (needs the Planescape Torment Forever mod)~ DESIGNATED 5
-REQUIRE_FILE ~PST_AI_Voices/audio/forever/VT31525.WAV~ ~The PST_AI_Voices folder is missing or incomplete. Extract the whole zip into the game folder (the one with Torment.exe), so that the PST_AI_Voices folder sits next to setup-PST_AI_Voices.exe, then run setup again.~
+// Annah's biography, Bestiary, Dak'kon's biography, Examine texts, Fall-From-Grace's biography, Ignus's biography, Morte's biography, Nordom's biography, Vhailor's biography
+BEGIN ~Bestiary, Biography and Examine Voices (needs the Planescape Torment Forever mod)~ DESIGNATED 5
+REQUIRE_FILE ~PST_AI_Voices/lines/forever.2da~ ~The PST_AI_Voices folder is missing or incomplete. Extract the whole zip into the game folder (the one with Torment.exe), so that the PST_AI_Voices folder sits next to setup-PST_AI_Voices.exe, then run setup again.~
+REQUIRE_FILE ~PST_AI_Voices/audio/forever/EX16619.WAV~ ~The PST_AI_Voices folder is missing or incomplete. Extract the whole zip into the game folder (the one with Torment.exe), so that the PST_AI_Voices folder sits next to setup-PST_AI_Voices.exe, then run setup again.~
 REQUIRE_FILE ~PST_AI_Voices/audio/forever/VT39429.WAV~ ~The PST_AI_Voices folder is missing or incomplete. Extract the whole zip into the game folder (the one with Torment.exe), so that the PST_AI_Voices folder sits next to setup-PST_AI_Voices.exe, then run setup again.~
 COPY ~PST_AI_Voices/audio/forever~ ~override~
+LAF attach_voices STR_VAR component = ~forever~ END
 ACTION_IF NOT DIRECTORY_EXISTS ~pst_forever~ THEN BEGIN PRINT ~These voices are installed, but the game cannot play them by itself. They need the free Planescape Torment Forever mod, and it is not in this folder yet: https://github.com/b5635/pst-ee-forever You can add it at any time. No need to run this setup again.~ END
 
